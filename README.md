@@ -1,0 +1,2 @@
+# .github
+Type Safe Dev
